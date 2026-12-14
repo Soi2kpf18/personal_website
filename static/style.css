@@ -23,7 +23,7 @@ body::before {
 
 .header {
     text-align: center;
-    font-size: 32px; /* cỡ chữ của Welcome... */
+    font-size: 28px; /* cỡ chữ của Welcome... */
     margin: 40px 0 20px 0;
     font-weight: bold;
     color: #333;
